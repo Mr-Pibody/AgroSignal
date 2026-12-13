@@ -1,0 +1,63 @@
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Environnement --------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Node / frontend ------------------------------------------------------
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# --- Tests frontend -------------------------------------------------------
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.playwright/
+
+# --- Données locales ------------------------------------------------------
+*.sqlite3
+*.db
+/tmp/
+data/generated/
+
+# --- Éditeurs / OS --------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Sauvegardes locales (ne jamais versionner les exports de base)
+*.dump
+*.backup
+agrosignal-backup.*
+
+# --- Secrets et fichiers sensibles ---
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.secret
+*.sqlite
+*.sqlite3
+*.log
+*.zip
+credentials.json
+service-account.json

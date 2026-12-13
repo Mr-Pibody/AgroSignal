@@ -1,0 +1,4 @@
+farm_name;plot_name;area_ha;latitude;longitude;soil_type;irrigation_type;crop_code;variety;planting_date;expected_harvest_date;growth_stage
+Exploitation Houéyiho (démo);Parcelle importée 1;1.2000;6.3654;2.4183;sablo-limoneux;drip;maize;DMR-ESR-Y;2026-10-15;2027-02-10;floraison
+Exploitation Houéyiho (démo);Parcelle importée 2;0.8000;6.3701;2.4102;argileux;manual;tomato;Padma;2026-11-02;2027-02-01;floraison
+Exploitation Houéyiho (démo);Parcelle invalide (démo);-1;6.3701;2.4102;sableux;rain_fed;rice;;2026-10-01;;tallage
