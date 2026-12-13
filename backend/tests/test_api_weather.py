@@ -6,7 +6,6 @@ from datetime import date, timedelta
 
 import httpx
 import pytest
-from tests.conftest import FakeProvider
 
 from agrosignal.config import get_settings
 from agrosignal.services.weather import (
@@ -17,6 +16,7 @@ from agrosignal.services.weather import (
     WeatherService,
     location_key,
 )
+from tests.conftest import FakeProvider
 
 
 def test_forecast_endpoint_exposes_provenance(client, auth_headers):
